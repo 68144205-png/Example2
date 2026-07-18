@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="เว็บไซต์ GG - ยินดีต้อนรับสู่เว็บไซต์ของเรา">
+    <title>GG - ยินดีต้อนรับ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="brand">
+            <a href="/">GG</a>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#good">ดี</a></li>
+                <li><a href="#medium">กลาง</a></li>
+                <li><a href="#low">ต่ำ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <h1>ยินดีต้อนรับ</h1>
+            <p>นี่คือส่วน hero ของเว็บไซต์</p>
+        </section>
+        <section class="contact" id="contact">
+            <h2>ติดต่อ</h2>
+            <address>
+                <p>อีเมล: <a href="mailto:example@example.com">example@example.com</a></p>
+                <p>เบอร์: <a href="tel:081-234-5678">081-234-5678</a></p>
+            </address>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">ชื่อ</label>
+                    <input id="name" name="name" type="text" placeholder="ชื่อของคุณ" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">ข้อความ</label>
+                    <textarea id="message" name="message" placeholder="ข้อความของคุณ" required></textarea>
+                </div>
+                <button type="submit">ส่ง</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2024 GG. All rights reserved.</p>
+    </footer>
+</body>
+</html>
